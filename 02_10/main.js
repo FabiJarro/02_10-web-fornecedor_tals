@@ -16,3 +16,4 @@ console.log(fornecedorPessoa.fornecedorPessoaDetalhes(), "\n")
 const fornecedorEmpresa= new FornecedorEmpresa("Isa", "(11)99760-4356", "12345678999", "1234567", "123" )
 console.log("Detalhes fornecedor empresa")
 console.log(fornecedorEmpresa.fornecedorEmpresaDetalhes())
+

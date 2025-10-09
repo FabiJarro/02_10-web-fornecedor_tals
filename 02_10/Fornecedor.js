@@ -1,28 +1,33 @@
-class Fornecedor{
-    constructor (nome="Sem nome", fone="(00) 1123567"){
-        this.nome=nome
-        this.fone=fone
+class Fornecedor {
+    #nome
+    #fone
+
+    constructor(nome = "Sem nome", fone = "(00) 1123567") {
+        this.#nome = nome
+        this.#fone = fone
     }
 
-    setNome(nome){
-        this.nome=nome
+    setNome(nome) {
+        this.#nome = nome
     }
 
-    setFone(fone){
-        this.fone=fone
+    setFone(fone) {
+        this.#fone = fone
     }
 
-    getNome(){
-        return this.nome
+    getNome() {
+        return this.#nome
     }
 
-    getFone(){
-        return this.fone
+    getFone() {
+        return this.#fone
     }
 
-    fornecedorDetalhes(){
-        return`nome: ${this.nome}, telefone:${this.fone}`
+    fornecedorDetalhes() {
+        return `nome: ${this.#nome}, telefone:${this.#fone}`
     }
+
+
 
 }
 export default Fornecedor;
